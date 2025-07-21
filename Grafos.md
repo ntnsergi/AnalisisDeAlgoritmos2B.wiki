@@ -186,7 +186,7 @@ public class AlgoritmoPrim {
 ```
 
 ### Taller de implementación 
-Pruebas de escritorio: 
+Pruebas de escritorio del Algortimo Prim: 
 
 1:
 
