@@ -1,6 +1,6 @@
 ## ¿Qué es un algoritmo probabilista?
 Un algoritmo probabilístico es un tipo de algoritmo que utiliza el azar o la aleatoriedad en su proceso de toma de decisiones para alcanzar una solución. A diferencia de los algoritmos deterministas, que siempre siguen el mismo camino para un conjunto de entradas dado, los algoritmos probabilísticos pueden tomar diferentes caminos en diferentes ejecuciones, aunque en promedio, deberían llevar a una buena solución.
-**Caracteristicas:**
+**Características:**
 * El mismo algoritmo puede comportarse de distinta forma aplicado a los mismos datos
 * A un algoritmo determinista nunca se le permite que no termine: hacer una división por 0, entrar en un bucle infinito, etc.
 * A un algoritmo probabilista se le puede permitir siempre que eso ocurra con una probabilidad muy pequeña para datos cualquiera.
