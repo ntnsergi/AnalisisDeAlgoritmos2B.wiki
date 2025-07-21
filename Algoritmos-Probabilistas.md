@@ -11,6 +11,12 @@ equivalente a la cantidad que se llevaría el dragón en 3 noches.
 Obtendré x-8y.
 <img width="205" height="288" alt="image" src="https://github.com/user-attachments/assets/b03847b4-51c5-47f6-91d5-764bdd631e60" />
  
+### Hay una manera sencilla de descubrir la solución:
+Usar una moneda, lanzarla al aire para decidir a qué lugar voy primero
+(A o B).
+* Si acierto a ir en primer lugar al sitio adecuado, obtengo x-5y lingotes.
+* Si no acierto, voy al otro sitio después y me conformo con x-10y lingotes.
+* El beneficio esperado medio es x-7.5y lingotes.
 
 
 
