@@ -65,3 +65,13 @@ public class CambioMonedas {
 }
 
 ```
+
+## Ejemplo de Prueba de escritorio 
+
+1:
+
+<img width="686" height="787" alt="image" src="https://github.com/user-attachments/assets/a7b7a5d9-a6fe-4cdd-851e-3e1250b65767" />
+
+2:
+
+<img width="872" height="776" alt="image" src="https://github.com/user-attachments/assets/3f93412e-92be-4a6e-b082-76407d30959a" />
