@@ -77,7 +77,8 @@ public class GeneradorPseudoaleatorio {
     }
 }
 ```
-
+## Resolución del Taller planteado 
+https://github.com/ntnsergi/AnalisisDeAlgoritmos2B/blob/main/GeneradorPseudoaleatorio.java
 
 
 
